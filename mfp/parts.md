@@ -13,5 +13,5 @@
 | 0.25W Resistor kit | BOJACK <MODEL> | $10 | Amazon |
 | 6-Color Solid Core Wire | TUOFENG 22 AWG | $17 | Amazon |
 | Op-amp (Rail Splitter) | OPA548T | $46.33 | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/OPA548T/266166) |
-| 3W 10kΩ Resistor | CPF310K000FHB14 | $12? | [DigiKey](https://www.digikey.com/en/products/detail/vishay-dale/CPF310K000FHB14/25879556) |
+| 3W 10kΩ Resistor | CPF310K000FHB14 | $3.27 | [DigiKey](https://www.digikey.com/en/products/detail/vishay-dale/CPF310K000FHB14/25879556) |
 | Terminal Block kit | BOJACK? <MODEL> | $9 | Amazon |
