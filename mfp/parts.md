@@ -1,6 +1,6 @@
 
-| Part | Cost | Supplier |
-| :--- | :--- | :--- |
+| Part | Model | Cost | Supplier |
+| :--- | :--- | :--- | :--- |
 | BK Precision 1688B Power Supply | $460 | tbd |
 | NIDAQ USB-6001 | $353 | tbd |
 | Kuman <MODEL> Waveform Generator | $140 | tbd |
