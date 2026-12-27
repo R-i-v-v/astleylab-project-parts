@@ -6,7 +6,7 @@
 | Waveform Generator | Kuman <MODEL> | $140 | tbd |
 | Multiplexer | Sparkfun <MODEL> | $3.50 | Sparkfun |
 | Binary Counter | CD74HCT93E | $2.10 | DigiKey |
-| Schmitt Trigger Inverter | CS74HCT14E | $0.88 | DigiKey |
+| Schmitt Trigger | CS74HCT14E | $0.88 | DigiKey |
 | Protoboard kit | ELEGOO <MODEL> | $10 | Amazon |
 | Electrolytic Cap kit | BOJACK <MODEL> | $17 | Amazon |
 | Ceramic Cap kit | BOJACK <MODEL> | $12 | Amazon |
