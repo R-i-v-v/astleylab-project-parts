@@ -1,10 +1,10 @@
 +-------------------------------------+--------+
 |                Item                 |  Price |
 +-------------------------------------+--------+
-| BK Precision 1688B Power Supply     |  $460  |
-| NIDAQ USB-6001                      |  $353  | 
-|       |   1 |  1507 |  1507 |
-|       |   1 |  1507 |  1507 |
-|       |   1 |  1507 |  1507 |
-|       |   1 |  1507 |  1507 |
-+---------------------------+-----+-------+-------+
+| BK Precision 1688B Power Supply     | $ 460  |
+| NIDAQ USB-6001                      | $ 353  | 
+| Kuman <MODEL> Waveform Generator    | $ 140  |
+| Sparkfun <MODEL> Multiplexer        | $ 3.50 |
+| CD74HCT93E Binary Counter           | $ 2.10 |
+| CS74HCT14E Schmitt Trigger Inverter | $ 0.88 |
++-------------------------------------+-------+
