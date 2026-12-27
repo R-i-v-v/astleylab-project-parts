@@ -15,5 +15,5 @@
 | OPA548T Op-amp (Rail Splitter) | | $26? | tbd |
 | unsure what power resistors | | $12? | tbd |
 | BOJACK? <MODEL> Terminal Block kit | | $9 | tbd |
-| Microcontroller | | $3 | [Digikey](https://example.com) | |
-| PCB | $4 | [JLCPCB](https://example.com) |
+| Microcontroller | | $3 | [Digikey](https://example.com) |
+| PCB | | $4 | [JLCPCB](https://example.com) |
