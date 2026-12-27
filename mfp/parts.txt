@@ -1,10 +1,18 @@
-+-------------------------------------+--------+
-|                Item                 |  Price |
-+-------------------------------------+--------+
-| BK Precision 1688B Power Supply     | $ 460  |
-| NIDAQ USB-6001                      | $ 353  | 
-| Kuman <MODEL> Waveform Generator    | $ 140  |
-| Sparkfun <MODEL> Multiplexer        | $ 3.50 |
-| CD74HCT93E Binary Counter           | $ 2.10 |
-| CS74HCT14E Schmitt Trigger Inverter | $ 0.88 |
-+-------------------------------------+--------+
++---------------------------------------+--------+
+|                Item                   |  Price |
++---------------------------------------+--------+
+| BK Precision 1688B Power Supply       | $  460 |
+| NIDAQ USB-6001                        | $  353 | 
+| Kuman <MODEL> Waveform Generator      | $  140 |
+| Sparkfun <MODEL> Multiplexer          | $ 3.50 |
+| CD74HCT93E Binary Counter             | $ 2.10 |
+| CS74HCT14E Schmitt Trigger Inverter   | $ 0.88 |
+| ELEGOO <MODEL> Protoboard kit         | $   10 |
+| BOJACK <MODEL> Electrolytic Cap kit   | $   17 |
+| BOJACK <MODEL> Ceramic Cap kit        | $   12 |
+| BOJACK <MODEL> 0.25W Resistor kit     | $   10 |
+| TUOFENG 22AWG 6-Color Solid Core Wire | $   17 |
+| OPA548T Op-amp (Rail Splitter)        | $   26?|
+| unsure what power resistors           | $   12?|
+| BOJACK? <MODEL> Terminal Block kit    | $    9 |
++---------------------------------------+--------+
