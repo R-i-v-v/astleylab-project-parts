@@ -7,4 +7,4 @@
 | Sparkfun <MODEL> Multiplexer        | $ 3.50 |
 | CD74HCT93E Binary Counter           | $ 2.10 |
 | CS74HCT14E Schmitt Trigger Inverter | $ 0.88 |
-+-------------------------------------+-------+
++-------------------------------------+--------+
